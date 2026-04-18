@@ -1,0 +1,6 @@
+streamlit
+pandas
+numpy
+statsmodels>=0.14
+scipy>=1.10
+plotly
